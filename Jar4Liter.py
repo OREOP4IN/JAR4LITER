@@ -1,4 +1,4 @@
-# DEOVIE LENTERA HIKMATULLAH 18320037
+# Deovie Lentera H.
 
 # Program Jar4Liter
 
